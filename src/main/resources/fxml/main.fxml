@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.pfm.baccalaureat.controller.MainController"
+            prefWidth="920" prefHeight="600"
+            styleClass="main-root">
+
+    <top>
+        <VBox spacing="0" alignment="CENTER">
+            <padding>
+                <Insets top="40" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <!-- Titre principal avec emoji -->
+            <Label text="📝 Jeu du Baccalauréat" 
+                   styleClass="main-title"/>
+            
+            <Label text="Teste tes connaissances et ta rapidité !" 
+                   styleClass="main-subtitle"/>
+
+            <!-- Choix de langue -->
+            <HBox spacing="12" alignment="CENTER" style="-fx-padding: 20 0 0 0;">
+                <Label text="🌐 Langue :" styleClass="main-lang-label"/>
+                <ChoiceBox fx:id="langChoice" prefWidth="100" 
+                          styleClass="main-choice"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" alignment="CENTER">
+            <padding>
+                <Insets top="20" right="100" bottom="40" left="100"/>
+            </padding>
+
+            <!-- Carte principale avec les boutons -->
+            <VBox spacing="18" alignment="CENTER" 
+                  styleClass="main-card">
+
+                <!-- Mode Solo -->
+                <Button text="🎮 Mode Solo" onAction="#lancerSolo" 
+                        prefWidth="300" prefHeight="55"
+                        styleClass="button main-btn-solo"/>
+
+                <!-- Mode Multijoueur -->
+                <Button text="🌐 Mode Multijoueur" onAction="#lancerMultijoueur" 
+                        prefWidth="300" prefHeight="55"
+                        styleClass="button main-btn-multi"/>
+
+                <!-- Séparateur -->
+                <Separator prefWidth="280" style="-fx-padding: 8 0 8 0;"/>
+
+                <!-- Gérer catégories -->
+                <Button text="📚 Gérer les catégories" onAction="#gererCategories" 
+                        prefWidth="300" prefHeight="45"
+                        styleClass="button main-btn-manage"/>
+
+                <!-- Paramètres -->
+                <Button text="⚙️ Paramètres" onAction="#ouvrirParametres" 
+                        prefWidth="300" prefHeight="45"
+                        styleClass="button main-btn-settings"/>
+
+            </VBox>
+
+            <!-- Footer info -->
+            <Label text="Avec La Collaboration Des Trois Futurs Ingénieurs: ELBELLAOUI AMR, BELOUANAS AYOUB, et ELHAYANI SAAD" 
+                styleClass="main-footer"
+                style="-fx-font-weight: bold;" />
+        </VBox>
+    </center>
+
+</BorderPane>

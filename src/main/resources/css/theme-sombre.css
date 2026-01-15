@@ -1,0 +1,101 @@
+.root {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: #e5e7eb;
+}
+
+.header {
+    -fx-background-color: #111827;
+    -fx-border-color: #1f2937;
+}
+
+.card {
+    -fx-background-color: #111827;
+    -fx-border-color: #1f2937;
+}
+
+.title {
+    -fx-text-fill: #f9fafb;
+}
+
+.subtitle {
+    -fx-text-fill: #cbd5e1;
+}
+
+.label {
+    -fx-text-fill: #e5e7eb;
+}
+
+.secondary {
+    -fx-background-color: #1f2937;
+    -fx-text-fill: #e5e7eb;
+    -fx-border-color: #334155;
+}
+
+.text-field {
+    -fx-background-color: #0b1220;
+    -fx-text-fill: #e5e7eb;
+    -fx-border-color: #334155;
+}
+
+.text-area {
+    -fx-background-color: #0b1220;
+    -fx-border-color: #334155;
+}
+
+.text-area .content {
+    -fx-background-color: #0b1220;
+}
+
+.choice-box {
+    -fx-background-color: #0b1220;
+    -fx-border-color: #334155;
+    -fx-mark-color: #e5e7eb;
+}
+
+.table-view {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #1f2937;
+}
+
+.table-view .column-header {
+    -fx-background-color: #111827;
+    -fx-text-fill: #e5e7eb;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #111827;
+}
+
+.separator .line {
+    -fx-border-color: #1f2937;
+}
+
+.check-box .box {
+    -fx-border-color: #64748b;
+}
+
+.main-root {
+    -fx-background-color: linear-gradient(to bottom right, #0f172a, #1f2937);
+}
+
+.multi-root {
+    -fx-background-color: linear-gradient(to bottom right, #0f172a, #1f2937);
+}
+
+.main-card,
+.multi-card {
+    -fx-background-color: #111827;
+    -fx-border-color: #1f2937;
+}
+
+.main-btn-manage,
+.main-btn-settings,
+.multi-btn-back {
+    -fx-background-color: #1f2937;
+    -fx-text-fill: #e5e7eb;
+    -fx-border-color: #334155;
+}
+
+.multi-hint {
+    -fx-text-fill: #cbd5e1;
+}

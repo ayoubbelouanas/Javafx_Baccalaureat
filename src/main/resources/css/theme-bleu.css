@@ -1,0 +1,83 @@
+.root {
+    -fx-background-color: #eaf2ff;
+}
+
+.header {
+    -fx-background-color: #5f9ced;
+    -fx-border-color: #5a83ce;
+}
+
+.card {
+    -fx-border-color: #6493ea;
+}
+
+.title {
+    -fx-text-fill: #0f172a;
+}
+
+.subtitle {
+    -fx-text-fill: #1e3a8a;
+}
+
+.secondary {
+    -fx-background-color: #6897e3;
+    -fx-text-fill: #a0a1a4;
+    -fx-border-color: #618adc;
+}
+
+.text-field {
+    -fx-border-color: #b6cdfa;
+}
+
+.text-area {
+    -fx-border-color: #7197e5;
+}
+
+.choice-box {
+    -fx-border-color: #b6cdfa;
+}
+
+.table-view {
+    -fx-border-color: #c7dbff;
+}
+
+.table-view .column-header {
+    -fx-background-color: #eff5ff;
+}
+
+.separator .line {
+    -fx-border-color: #c7dbff;
+}
+
+.main-root {
+    -fx-background-color: linear-gradient(to bottom right, #1d4ed8, #60a5fa);
+}
+
+.multi-root {
+    -fx-background-color: linear-gradient(to bottom right, #1d4ed8, #60a5fa);
+}
+
+.main-card,
+.multi-card {
+    -fx-background-color: #f8fbff;
+}
+
+.main-btn-solo,
+.main-btn-multi,
+.multi-btn-host,
+.multi-btn-join {
+    -fx-background-color: #2563eb;
+    -fx-effect: dropshadow(gaussian, rgba(37,99,235,0.35), 10, 0, 0, 3);
+}
+
+.main-btn-manage,
+.main-btn-settings,
+.multi-btn-back {
+    -fx-background-color: #e0ecff;
+    -fx-text-fill: #1e3a8a;
+    -fx-border-color: #b6cdfa;
+}
+
+.multi-hint {
+    -fx-text-fill: #1e40af;
+}

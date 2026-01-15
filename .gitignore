@@ -1,0 +1,12 @@
+# Java / JavaFX
+*.class
+*.log
+
+# Maven
+target/
+
+# IDE
+.vscode/
+.idea/
+
+*.db
